@@ -1,0 +1,70 @@
+/* Body */
+body {
+    background: linear-gradient(135deg, #ece9e6, #ffffff); /* soft gradient */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Clock Holder Card */
+.clockHolder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: hsl(0, 0%, 100%);
+    padding: 40px 60px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(238, 237, 237, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.clockHolder:hover {
+    transform: translateY(-5px); /* subtle hover lift */
+}
+
+/* Time Options (icons row) */
+.timeOption {
+    margin-bottom: 25px;
+}
+
+.timeOption i {
+    margin: 0 12px;
+    font-size: 22px;
+    color: #666;
+    cursor: pointer;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.timeOption i:hover {
+    color: #6a11cb;
+    transform: scale(1.1);
+}
+
+/* Main Clock Box */
+.mainDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid #4a494b;
+    background: #fafafa;
+}
+
+/* Clock Text */
+.mainDiv p {
+    color: #7c2525;
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
